@@ -50,6 +50,10 @@ env:
 # Declare default permissions as read only.
 permissions: read-all
 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   manage-github-org-config:
     runs-on: ubuntu-latest
