@@ -1,6 +1,7 @@
 orgs:
   redhat-cop:
     admins:
+      - djdanielsson
       - etsauer
       - garethahealy
       - jaredburck
@@ -25,7 +26,6 @@ orgs:
       - adamgoossens
       - adlerfleurant
       - adonisgarciac
-      - agonzalezrh
       - ahardin-rh
       - ahsen-shah
       - akasurde
@@ -36,6 +36,8 @@ orgs:
       - alinabuzachis
       - alisonlhart
       - andrew-jones
+      - anna-savina
+      - anshulbehl
       - antonysallas
       - arnaik-rh
       - arnav3000
@@ -43,21 +45,24 @@ orgs:
       - artificial-intelligence
       - arvin-a
       - ashokjammula1
+      - awoldegi-rh
+      - azgabur
       - bardielle
       - bbeaudoin
       - bbethell-1
       - bbgrimmett2
       - beeankha
       - beelandc
-      - bevans
       - bkaraoren
       - bmarlow
       - bontreger
       - boogiespook
       - bosebc
       - brahmanim
+      - brandor5
       - branic
       - brennanpaciorek
+      - bstonema-rh
       - bszeti
       - burigolucas
       - cescoffier
@@ -65,18 +70,22 @@ orgs:
       - cgwalters
       - chadmf
       - chanoian
+      - chelliot-rh
       - chofstede
       - chynasan
       - cidrblock
       - ckavili
       - ckomopou
+      - ckyle-collab
       - ckyrouac
       - claudiol
       - cmcornejocrespo
       - cnuland
-      - cpeters
+      - codixon-rh
+      - cojmckee
       - cpmeadors
       - crenwick93
+      - cush4prez
       - d-jana
       - dagar22
       - daleroux
@@ -86,17 +95,24 @@ orgs:
       - david-igou
       - day0hero
       - ddreggors
+      - de1987
       - deewhyweb
       - deplist
       - dfajmon
-      - djdanielsson
+      - dfmateus
+      - dhlavac
       - drichtarik
       - eformat
       - ericzolf
       - erouvas
+      - eshanks16
       - eye0fra
+      - fabiendupont
+      - flozanorht
       - fridim
       - ganeshrn
+      - garysbland
+      - gferreir
       - giofontana
       - gjbianco
       - gnekic
@@ -106,8 +122,6 @@ orgs:
       - gonoph
       - gregjohnstewart
       - grodideal
-      - gsampaio-rh
-      - guidograzioli
       - hakbailey
       - hararora123
       - hcherukuri
@@ -116,6 +130,7 @@ orgs:
       - hector-vido
       - herve4m
       - hfenner
+      - hornjason
       - huddlesj
       - hultzj
       - hwurht
@@ -125,7 +140,9 @@ orgs:
       - ippul
       - itewk
       - ivarmu
+      - jameslabocki
       - jarcher
+      - jasondickerson
       - jayfray12
       - jeckersb
       - jeffcpullen
@@ -142,24 +159,25 @@ orgs:
       - jordigilh
       - josecastillolema
       - josephassiga
+      - jradabau-rh
       - jritter
       - jscar-hawk
       - jtudelag
       - juliaaano
       - juliovp01
       - juozasa
+      - jwbernin
       - kaileshmistry
-      - kaiobrien
       - kb-perbyte
       - kenwilli
       - kevin-whitespace
       - khalid-lemghari
-      - kincl
       - kk-at-redhat
       - kkoller
       - kleesc
       - klewis0928
       - kubealex
+      - kwozyman
       - kyetter
       - lautou
       - leethomasrh
@@ -169,6 +187,7 @@ orgs:
       - limershein
       - linuxeroagrio
       - linuxstudio
+      - logancorderredhat
       - lpanza
       - lpsantil
       - luckylittle
@@ -188,12 +207,15 @@ orgs:
       - mattheh
       - matthew-willis-redhat
       - maxamillion
+      - mdujava
       - mffiedler
       - mglantz
       - mhjacks
       - mike4263
       - mikemorency
+      - miteshget
       - mjohns91
+      - mmacura311
       - mmtktl
       - mophahr
       - mpetrive-rh
@@ -203,12 +225,12 @@ orgs:
       - natelove
       - nerdingitout
       - newgoliath
-      - nickjordan
       - nilashishc
       - nirarg
       - noelo
       - nonyno3lle
       - noseka1
+      - nsine-rh
       - nzwulfin
       - opuk
       - p3ck
@@ -222,6 +244,7 @@ orgs:
       - pfeifferj
       - pittar
       - pkliczewski
+      - prajyot-parab
       - prakhar1985
       - psehgaft
       - qalthos
@@ -231,6 +254,7 @@ orgs:
       - raffaelespazzoli
       - ranabirchakraborty
       - rdruss
+      - redcx1
       - resolutecoder
       - rflorenc
       - rgoodson-redhat
@@ -240,6 +264,8 @@ orgs:
       - ribua
       - richm
       - ricker42
+      - ritzshah
+      - rl-rh
       - rmarting
       - rmgrimm
       - rnozaki
@@ -250,9 +276,9 @@ orgs:
       - romi1495
       - ronger4
       - roverflow
-      - ruchip16
       - rut31337
       - ryanzhang
+      - rydekull
       - sangeetaraghu
       - sborenst
       - sean-m-sullivan
@@ -260,9 +286,11 @@ orgs:
       - seravat
       - shah-zobair
       - shahargolshani
+      - shanemcd
       - shatakshiiii
       - shebistar
       - shellclear
+      - shellymiron
       - silvinux
       - spetrosi
       - springdo
@@ -272,21 +300,20 @@ orgs:
       - stephennimmo
       - stevefulme1
       - stocky37
-      - strangiato
-      - sumitridhal
       - swapdisk
       - systemroller
       - tech2734
+      - tedbrunell
       - thaas3
-      - theckang
       - thedoubl3j
+      - thekad
       - themoosman
       - thom-at-redhat
       - thomasphall
       - tima
+      - tiyoung-rh
       - tompage1994
       - tonykay
-      - tosmi
       - treddy08
       - trevorbox
       - trishnaguha
@@ -295,6 +322,7 @@ orgs:
       - vbroniko
       - victorock
       - vvaldez
+      - w4hf
       - wbentley15
       - welshstew
       - wilson-walrus
@@ -303,7 +331,7 @@ orgs:
       - yaish25491
       - yigitpolat
       - yonosoyvictor
-      - yvarbanov
+      - yordangit
     members_can_create_repositories: false
     name: Red Hat Communities of Practice
     teams:
@@ -320,20 +348,38 @@ orgs:
         members: []
         privacy: closed
         repos:
+          acm-policies: admin
           ansible-middleware-playbooks: admin
           ansible-role-jboss-common: admin
           ansible_middleware_galaxy: admin
           applier-cli: admin
+          auto-docs: admin
           automate-jcliff: admin
+          automate-tower: admin
+          automate-tower-ha-dr: admin
+          automate-windows: admin
+          blockchain-cop: admin
           businessautomation-cop: admin
           canary: admin
           casl-ansible: admin
           casl-galaxy: admin
+          cert-operator: admin
+          classroom: admin
+          cloud_provision_automation_collection: admin
+          cluster-lifecycle: admin
+          common-automation: admin
           community-operators: admin
           container-native-spring-postgresql: admin
           dark-tower: admin
           dash: admin
+          disconnectedinfra: admin
           distributed-working-cop: admin
+          dynamic-rbac-operator: admin
+          elk_automation: admin
+          git-flow: admin
+          gows: admin
+          hardware_automation_collection: admin
+          image-scanning-signing-service: admin
           jboss_amq: admin
           jboss_amq_openshift: admin
           jboss_bxms: admin
@@ -342,14 +388,24 @@ orgs:
           jboss_fuse: admin
           jboss_webserver: admin
           k8s-notify: admin
+          katacoda-scenarios: admin
           microsegmentation-operator: admin
+          middleware_ocpv: admin
+          molecule_cicd_automation: admin
+          ocp-disconnected-docs: admin
           ocp-supply-chain-demo: admin
+          ocp4-prereqs-validator: admin
+          ocp4-vsphere-workshop: admin
+          onboarding-manager: admin
           open-organization: admin
           openshift-4-alpha-enablement: admin
           openshift-demo-library: admin
+          openshift-disconnected-operators: admin
           openshift-elasticsearch: admin
           openshift-event-controller: admin
           openshift-image-signing-scanning: admin
+          openshift-infra-skel: admin
+          openshift-management: admin
           openshift-migration-best-practices: admin
           openshift-playbooks: admin
           operationalizing-openshift-lab: admin
@@ -357,18 +413,37 @@ orgs:
           pathfinder-ui: admin
           pbl-rocketchat: admin
           pipeline-library: admin
+          podpreset-webhook: admin
+          project-initialize-operator: admin
+          public-cloud-cop: admin
+          quarkus-scalable-graphql-demo: admin
+          redhat-cop-operators: admin
           redhat_sso: admin
           resource-locker-operator: admin
           rhc-ocp-playbook-test: admin
           rocketchat-integrations: admin
           rti: admin
+          service-mesh-patterns: admin
           spring-rest: admin
           template2helm: admin
+          test-infra: admin
+          testing-cop: admin
+          tool-integrations: admin
+          tower_grafana_dashboards: admin
           uncontained.io: admin
+      advanced-satellite-arch:
+        description: Core maintainers for the Advanced Satellite Architecture code
+        maintainers:
+          - cojmckee
+          - jwbernin
+        members:
+          - matthew-willis-redhat
+        privacy: closed
+        repos:
+          advanced-satellite-arch: admin
       agnosticd-core:
         description: Core team members for the agnosticd project.
         maintainers:
-          - agonzalezrh
           - fridim
           - jkupferer
           - newgoliath
@@ -391,7 +466,9 @@ orgs:
           - jeffmcutter
           - sabre1041
           - wmckinley1
-        members: []
+        members:
+          - redcx1
+          - tech2734
         privacy: closed
         repos:
           aap-bridge: admin
@@ -428,7 +505,6 @@ orgs:
           - nilashishc
           - rohitthakur2590
           - roverflow
-          - ruchip16
           - trishnaguha
         members: []
         privacy: closed
@@ -518,7 +594,6 @@ orgs:
         privacy: closed
         repos:
           appdev-cop: admin
-          quarkus-scalable-graphql-demo: admin
         teams:
           appdev-cop-committers:
             description: ""
@@ -537,40 +612,21 @@ orgs:
             privacy: closed
             repos:
               appdev-cop: admin
-              quarkus-scalable-graphql-demo: admin
-      auto-docs:
-        description: ""
-        maintainers:
-          - etsauer
-          - oybed
-          - sabre1041
-        privacy: closed
-        repos:
-          auto-docs: read
-        teams:
-          auto-docs-mergers:
-            description: ""
-            maintainers:
-              - etsauer
-              - oybed
-              - sabre1041
-            privacy: closed
-            repos:
-              auto-docs: write
       automation-cop-members:
         description: ""
         maintainers:
           - bontreger
           - djdanielsson
-          - ericzolf
           - jeffmcutter
           - mophahr
           - sabre1041
           - vvaldez
+          - w4hf
         members:
           - adonisgarciac
           - branic
           - chofstede
+          - ericzolf
           - ivarmu
           - kk-at-redhat
           - lennysh
@@ -586,34 +642,25 @@ orgs:
           aap_configuration_template: write
           aap_utilities: write
           ansible_collections_tooling: write
-          automate-exotic: write
-          automate-tower: write
-          automate-tower-ha-dr: write
-          automate-windows: write
           automate_fedora_desktop: write
           automation-good-practices: write
-          cloud_provision_automation_collection: write
-          common-automation: write
           eda_configuration: write
           ee_utilities: write
-          elk_automation: write
-          hardware_automation_collection: write
           infra.aap_configuration: write
           infra.controller_configuration: write
           infra.leapp: write
           infra.satellite_configuration: write
-          molecule_cicd_automation: write
         teams:
           automation-cop-mgrs:
             description: ""
             maintainers:
               - bontreger
               - djdanielsson
-              - ericzolf
               - jeffmcutter
               - mophahr
               - sabre1041
               - vvaldez
+              - w4hf
             members: []
             privacy: closed
             repos:
@@ -621,22 +668,13 @@ orgs:
               aap_configuration_template: admin
               aap_utilities: admin
               ansible_collections_tooling: admin
-              automate-exotic: admin
-              automate-tower: admin
-              automate-tower-ha-dr: admin
-              automate-windows: admin
               automate_fedora_desktop: admin
               automation-good-practices: admin
-              cloud_provision_automation_collection: admin
-              common-automation: admin
               eda_configuration: admin
               ee_utilities: admin
-              elk_automation: admin
-              hardware_automation_collection: admin
               infra.aap_configuration: admin
               infra.controller_configuration: admin
               infra.satellite_configuration: admin
-              molecule_cicd_automation: admin
           automation-cop-tower-mgrs:
             description: AAP Config as Code managers
             maintainers:
@@ -644,7 +682,7 @@ orgs:
               - sean-m-sullivan
               - tompage1994
             members:
-              - bevans
+              - branic
             privacy: closed
             repos:
               aap_config_as_code_docs: admin
@@ -672,7 +710,6 @@ orgs:
               - ericzolf
               - ganeshrn
               - gomathiselvis
-              - guidograzioli
               - hakbailey
               - hcherukuri
               - hdefazio
@@ -722,7 +759,6 @@ orgs:
               infra.osbuild: admin
               infra.rhacs_configuration: admin
               infra.windows_ops: admin
-              middleware_ocpv: admin
               network.acls: admin
               network.backup: admin
               network.base: admin
@@ -735,13 +771,6 @@ orgs:
               network.vpn: admin
               quay_configuration: admin
               security.firewall_mgmt: admin
-      blockchain-cop:
-        description: The Blockchain Community of Practice
-        maintainers:
-          - robotsail
-        privacy: closed
-        repos:
-          blockchain-cop: write
       container-cop:
         description: Contributors to the Containers & PaaS CoP
         maintainers:
@@ -827,13 +856,9 @@ orgs:
               - themoosman
             privacy: closed
             repos:
-              cluster-lifecycle: read
               container-pipelines: read
               declarative-openshift: read
-              git-flow: read
-              gows: read
               ninja-points: read
-              openshift-management: read
               openshift-templates: read
             teams:
               cant-contain-this-mergers:
@@ -854,7 +879,6 @@ orgs:
                 privacy: closed
                 repos:
                   declarative-openshift: write
-                  gows: write
                   openshift-toolkit: admin
           casl:
             description: Container Automation Solutions Lab contributors
@@ -876,16 +900,9 @@ orgs:
                 privacy: closed
                 repos:
                   casl-ansible: write
-                  cert-operator: write
-                  cluster-lifecycle: write
                   declarative-openshift: write
-                  dynamic-rbac-operator: write
-                  infra-ansible: write
                   monitoring: write
-                  onboarding-manager: write
                   openshift-applier: write
-                  openshift-management: write
-                  tool-integrations: write
           container-cop-core:
             description: Core team for the PaaS & Containers CoP
             maintainers:
@@ -899,33 +916,18 @@ orgs:
               - raffaelespazzoli
             privacy: closed
             repos:
-              acm-policies: admin
               bats-library: admin
               casl-ansible: admin
               chocolatey-packages: admin
               container-pipelines: admin
               containers-quickstarts: admin
               homebrew-redhat-cop: admin
-              katacoda-scenarios: admin
               keepalived-operator: admin
-              ocp4-prereqs-validator: admin
-              ocp4-vsphere-workshop: admin
-              onboarding-manager: write
               openshift-applier: admin
-              openshift-management: admin
               openshift-templates: admin
               openshift-toolkit: admin
               org: admin
               osia: admin
-              podpreset-webhook: admin
-          container-security:
-            description: Container Security
-            maintainers:
-              - cnuland
-              - sabre1041
-            privacy: closed
-            repos:
-              image-scanning-signing-service: admin
           day-in-the-life:
             description: Day in the Life of a Developer team
             maintainers:
@@ -945,12 +947,8 @@ orgs:
               - springdo
             privacy: closed
             repos:
-              cluster-lifecycle: read
-              git-flow: read
-              gows: read
               helm-charts: read
               ninja-points: read
-              openshift-management: read
               openshift-performance-testing: read
               rego-policies: read
             teams:
@@ -976,7 +974,6 @@ orgs:
                   container-pipelines: admin
                   containers-quickstarts: admin
                   helm-charts: admin
-                  openshift-management: admin
                   openshift-performance-testing: admin
                   openshift-templates: admin
                   openshift-toolkit: admin
@@ -1042,7 +1039,6 @@ orgs:
                   - pittar
                   - raffaelespazzoli
                   - sabre1041
-                  - strangiato
                 privacy: closed
                 repos:
                   gitops-catalog: admin
@@ -1055,7 +1051,6 @@ orgs:
               - raffaelespazzoli
               - rflorenc
               - sabre1041
-              - tosmi
             privacy: closed
             repos: {}
           helpernode:
@@ -1067,18 +1062,6 @@ orgs:
             privacy: closed
             repos:
               ocp4-helpernode: admin
-          ocp-disconnected:
-            description: "OCP disconnected special interest group"
-            maintainers:
-              - itewk
-              - jflowers
-              - sabre1041
-            members:
-              - arvin-a
-            privacy: closed
-            repos:
-              ocp-disconnected-docs: admin
-              openshift-disconnected-operators: admin
           operators-wg:
             description: ""
             maintainers:
@@ -1087,11 +1070,9 @@ orgs:
             members:
               - kkoller
               - mathianasj
-              - nickjordan
               - trevorbox
             privacy: closed
             repos:
-              cert-operator: read
               cert-utils-operator: read
               community-operators-prod: read
               dynamic-rbac-operator: read
@@ -1103,23 +1084,13 @@ orgs:
               kube-rbac-proxy: read
               must-gather-operator: read
               namespace-configuration-operator: read
-              openshift-disconnected-operators: read
               operator-utils: read
               patch-operator: read
               proactive-node-scaling-operator: read
-              project-initialize-operator: read
-              redhat-cop-operators: read
               vault-config-operator: read
               vault-plugin-secrets-quay: read
               volume-expander-operator: read
             teams:
-              dynamic-rbac-operator-admins:
-                description: Admin group for the dynamic-rbac-operator
-                maintainers:
-                  - oybed
-                privacy: closed
-                repos:
-                  dynamic-rbac-operator: admin
               operators-wg-mergers:
                 description: ""
                 maintainers:
@@ -1129,10 +1100,8 @@ orgs:
                   - trevorbox
                 privacy: closed
                 repos:
-                  cert-operator: admin
                   cert-utils-operator: admin
                   community-operators-prod: admin
-                  dynamic-rbac-operator: admin
                   egressip-ipam-operator: admin
                   github-workflows-operators: admin
                   gitwebhook-operator: admin
@@ -1142,12 +1111,9 @@ orgs:
                   kube-rbac-proxy: admin
                   must-gather-operator: admin
                   namespace-configuration-operator: admin
-                  openshift-disconnected-operators: admin
                   operator-utils: admin
                   patch-operator: admin
                   proactive-node-scaling-operator: admin
-                  project-initialize-operator: admin
-                  redhat-cop-operators: admin
                   vault-config-operator: admin
                   vault-plugin-secrets-quay: admin
                   volume-expander-operator: admin
@@ -1162,14 +1128,11 @@ orgs:
                   - cnuland
                   - kkoller
                   - mathianasj
-                  - nickjordan
                   - noseka1
                 privacy: closed
                 repos:
-                  cert-operator: write
                   cert-utils-operator: write
                   community-operators-prod: write
-                  dynamic-rbac-operator: write
                   egressip-ipam-operator: write
                   github-workflows-operators: write
                   gitwebhook-operator: write
@@ -1178,12 +1141,9 @@ orgs:
                   kube-rbac-proxy: write
                   must-gather-operator: write
                   namespace-configuration-operator: write
-                  openshift-disconnected-operators: write
                   operator-utils: write
                   patch-operator: write
                   proactive-node-scaling-operator: write
-                  project-initialize-operator: write
-                  redhat-cop-operators: write
                   vault-config-operator: write
                   vault-plugin-secrets-quay: write
                   volume-expander-operator: write
@@ -1225,13 +1185,19 @@ orgs:
               namespace-configuration-operator: triage
               openshift-toolkit: triage
               vault-config-operator: triage
-      cyberinfrasig:
-        description: "Cyber Infrastructure Special Interest Group"
+      eco-ansible-content:
+        description: Ecosystem Engineering Ansible content team
         maintainers:
-          - hfenner
+          - mikemorency
+          - p3ck
+          - ronger4
+          - shahargolshani
+          - thekad
+          - yaish25491
         privacy: closed
         repos:
-          disconnectedinfra: admin
+          infra.mecm_ops: write
+          infra.windows_ops: write
       edge-automation:
         description: Edge repos automation
         maintainers:
@@ -1349,7 +1315,6 @@ orgs:
           - wkulhanek
         members:
           - 9strands
-          - agonzalezrh
           - ahsen-shah
           - aleixhub
           - andrew-jones
@@ -1370,23 +1335,20 @@ orgs:
           - treddy08
           - wilson-walrus
           - yonosoyvictor
-          - yvarbanov
+          - yordangit
         privacy: closed
         repos:
           agnosticd: write
           agnosticv: read
           babylon: read
           babylon-events-console: read
-          classroom: write
           k8s_config: read
-          openshift-infra-skel: read
           openshift-lab-origin: write
         teams:
           babylon:
             description: "Babylon Team"
             maintainers:
               - 9strands
-              - agonzalezrh
               - aleixhub
               - andrew-jones
               - ashokjammula1
@@ -1407,7 +1369,6 @@ orgs:
                 description: "Babylon Team Administrators"
                 maintainers:
                   - 9strands
-                  - agonzalezrh
                   - ahsen-shah
                   - aleixhub
                   - andrew-jones
@@ -1438,7 +1399,7 @@ orgs:
               - newgoliath
               - wkulhanek
               - yonosoyvictor
-              - yvarbanov
+              - yordangit
             members:
               - marcosmamorim
               - rut31337
@@ -1450,11 +1411,31 @@ orgs:
               babylon: admin
               babylon-events-console: admin
               babylon_agnostics: admin
-              classroom: admin
               k8s_config: admin
-              openshift-infra-skel: admin
               openshift-lab-origin: admin
               rhdp-monitoring-scripts: admin
+      infra-ado-admin:
+        description: infra.automation-development-office maintainers
+        maintainers:
+          - chelliot-rh
+          - cush4prez
+          - jradabau-rh
+          - nsine-rh
+        privacy: closed
+        repos:
+          infra.automation-development-office: admin
+      infra-ado-dev:
+        description: infra.automation-development-office developers
+        maintainers:
+          - awoldegi-rh
+          - brandor5
+          - bstonema-rh
+          - ckyle-collab
+          - codixon-rh
+          - tiyoung-rh
+        privacy: closed
+        repos:
+          infra.automation-development-office: write
       infra-platform-configuration:
         description: A collection of roles to manage Ansible Automation Platform
         maintainers:
@@ -1485,6 +1466,43 @@ orgs:
         privacy: closed
         repos:
           infra.support_assist: admin
+      lightwell-cop:
+        description: Lightwell Community of Practice
+        maintainers:
+          - eshanks16
+          - rmarting
+          - sabre1041
+        members:
+          - ericzolf
+          - rydekull
+        privacy: closed
+        repos:
+          lightwell-cop: read
+          security.lightwell: read
+        teams:
+          lightwell-cop-admins:
+            description: Lightwell Community of Practice Admins
+            maintainers:
+              - eshanks16
+              - rmarting
+              - sabre1041
+            privacy: closed
+            repos:
+              lightwell-cop: admin
+              security.lightwell: admin
+          lightwell-cop-mergers:
+            description: Lightwell Community of Practice Mergers
+            maintainers:
+              - eshanks16
+              - rmarting
+              - sabre1041
+            members:
+              - ericzolf
+              - rydekull
+            privacy: closed
+            repos:
+              lightwell-cop: write
+              security.lightwell: write
       mdt:
         description: Metrics Driven Transformation
         maintainers:
@@ -1579,6 +1597,7 @@ orgs:
           - shellclear
           - spyrexd
           - stevefulme1
+          - tech2734
           - vvaldez
         members: []
         privacy: closed
@@ -1642,56 +1661,11 @@ orgs:
               openshift_virtualization_ops: admin
       partner-ecosystem-certification:
         description: Partner ecosystem certification team
-        maintainers:
-          - sumitridhal
+        maintainers: []
         members: []
         privacy: closed
         repos:
           rhcert-automation: write
-      project-initializer:
-        description: ""
-        maintainers:
-          - cnuland
-          - gnekic
-          - sabre1041
-        members: []
-        privacy: closed
-        repos:
-          project-initialize-operator: write
-        teams:
-          project-initializer-mergers:
-            description: ""
-            maintainers:
-              - sabre1041
-            members:
-              - cnuland
-              - gnekic
-            privacy: closed
-            repos:
-              project-initialize-operator: admin
-      pubcop:
-        description: ""
-        maintainers:
-          - etsauer
-        members:
-        privacy: closed
-        repos:
-          public-cloud-cop: read
-        teams:
-          pubcopadm:
-            description: ""
-            maintainers:
-              - etsauer
-            privacy: closed
-            repos:
-              public-cloud-cop: admin
-          pubcopcontrib:
-            description: ""
-            maintainers:
-              - etsauer
-            privacy: closed
-            repos:
-              public-cloud-cop: write
       redhat-cop-sre:
         description: "Red Hat CoP SRE"
         maintainers:
@@ -1707,7 +1681,6 @@ orgs:
         repos:
           org: admin
           redhat-cop.github.io: admin
-          test-infra: admin
       rh4gsre:
         description: SRE practices for government
         maintainers:
@@ -1728,6 +1701,7 @@ orgs:
         privacy: closed
         repos:
           rhel-good-practices: admin
+          rhel-soe-ai: admin
         teams:
           rhel-cop-mgrs:
             description: ""
@@ -1740,6 +1714,7 @@ orgs:
             privacy: closed
             repos:
               rhel-good-practices: admin
+              rhel-soe-ai: admin
           rhel-good-practices-authors:
             description: ""
             maintainers:
@@ -1753,6 +1728,18 @@ orgs:
             privacy: closed
             repos:
               rhel-good-practices: write
+          rhel-soe-ai-admins:
+            description: ""
+            maintainers:
+              - kubealex
+              - mglantz
+              - myllynen
+              - opuk
+              - rydekull
+            members: []
+            privacy: closed
+            repos:
+              rhel-soe-ai: admin
       rhel-edge-automation-arch:
         description: RHEL for Edge Automation Deployment Architecture
         maintainers:
@@ -1827,26 +1814,14 @@ orgs:
         privacy: closed
         repos:
           serverlessworkflow-decisioning-cop: admin
-      service-mesh-patterns-admins:
-        description: Service Mesh Patterns Admins
+      skills:
+        description: "Maintains and manages agentic skills"
         maintainers:
-          - davgordo
-        members:
-          - trevorbox
+          - eformat
+          - hultzj
         privacy: closed
         repos:
-          service-mesh-patterns: admin
-      service-mesh-patterns-writers:
-        description: Service Mesh Patterns Writers
-        maintainers:
-          - infosec812
-        members:
-          - dasong666
-          - jayfray12
-          - rmgrimm
-        privacy: closed
-        repos:
-          service-mesh-patterns: write
+          skills: admin
       sqlserver-coi:
         description: SQL Server Community of Interest
         maintainers:
@@ -1855,15 +1830,6 @@ orgs:
         privacy: closed
         repos:
           sqlserver-coi: admin
-      testing-cop:
-        description: Testing Community of Practice
-        maintainers:
-          - arnaik-rh
-          - cpmeadors
-          - mffiedler
-        privacy: closed
-        repos:
-          testing-cop: admin
       viewfinder:
         description: "Viewfinder"
         maintainers:
